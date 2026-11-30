@@ -1,16 +1,8 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
-export const LogoMark = ({ className = "w-10 h-10" }) => (
-  <svg viewBox="0 0 48 48" fill="none" className={className} aria-hidden="true">
-    <circle cx="24" cy="24" r="21" stroke="#C9A84C" strokeWidth="2.5" />
-    <circle cx="24" cy="24" r="16.5" stroke="#C9A84C" strokeWidth="1" opacity="0.45" />
-    <path
-      d="M24 33c0-8 0-12-7-16 3 8 4 12 7 16zm0 0c0-8 0-12 7-16-3 8-4 12-7 16z"
-      fill="#C9A84C"
-    />
-    <path d="M24 33v-6" stroke="#0B1C2D" strokeWidth="2" strokeLinecap="round" />
-  </svg>
+export const LogoMark = ({ className = "" }) => (
+  <img src="/afc.png" alt="Logo AFC" className={`${className} object-contain`} />
 );
 
 export const Eyebrow = ({ children, dark = false }) => (

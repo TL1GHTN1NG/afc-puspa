@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { navLinks, WA_DEFAULT, BRAND_TITLE, CLIENT_NAME } from "../data/content";
-import { LogoMark, WaIcon } from "./ui-bits";
+import { WaIcon } from "./ui-bits";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -25,7 +25,7 @@ const Navbar = () => {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <a href="#beranda" data-testid="navbar-brand-logo" className="flex items-center gap-3">
-          <LogoMark className="h-10 w-10" />
+          <img src="/afc.png" alt="Logo AFC" className="h-10 w-10 object-contain" />
           <span className="leading-tight">
             <span className="block font-serif text-base font-semibold tracking-tight text-navy">
               {BRAND_TITLE}
