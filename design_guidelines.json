@@ -1,0 +1,267 @@
+{
+  "project_name": "AFC Official Partner — Puspa Fiskiawati",
+  "archetype": "Japanese Luxury Wellness meets Modern Healthcare (Helix-inspired spaciousness)",
+  "emotional_tone": "Calm, premium, deeply trustworthy, personal medical/wellness advisory, scientifically grounded Japanese heritage",
+  "theme": "Light theme with deep midnight navy contrast, champagne gold accents, and warm cream canvas",
+  "colors": {
+    "palette": {
+      "primary_navy": "#0B1C2D",
+      "navy_deep": "#071320",
+      "navy_soft": "#162E47",
+      "accent_gold": "#C9A84C",
+      "accent_gold_hover": "#B39238",
+      "accent_gold_light": "#F7F2E7",
+      "cream_bg": "#F8F5F0",
+      "cream_surface": "#FDFBF7",
+      "pure_white": "#FFFFFF",
+      "text_main": "#0B1C2D",
+      "text_muted": "#556575",
+      "text_subtle": "#8A99A8",
+      "border_soft": "rgba(11, 28, 45, 0.08)",
+      "border_gold": "rgba(201, 168, 76, 0.35)",
+      "whatsapp_green": "#25D366"
+    },
+    "gradients": {
+      "gold_cta": "linear-gradient(135deg, #D4AF37 0%, #C9A84C 50%, #B89230 100%)",
+      "hero_bg": "radial-gradient(circle at 85% 20%, rgba(201, 168, 76, 0.08) 0%, rgba(248, 245, 240, 0.6) 40%, #FFFFFF 100%)",
+      "card_highlight": "linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 245, 240, 0.8) 100%)",
+      "navy_banner": "linear-gradient(135deg, #0B1C2D 0%, #162E47 100%)"
+    }
+  },
+  "typography": {
+    "heading_font": "Cormorant Garamond, Playfair Display, serif",
+    "body_font": "Plus Jakarta Sans, Inter, sans-serif",
+    "japanese_accent_font": "Shippori Mincho, serif",
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-serif tracking-tight leading-[1.12]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-serif tracking-tight text-[#0B1C2D]",
+      "subsection_h3": "text-xl sm:text-2xl font-serif text-[#0B1C2D]",
+      "body_lg": "text-lg text-[#556575] leading-relaxed",
+      "body_base": "text-base text-[#556575] leading-relaxed",
+      "eyebrow": "text-xs font-semibold uppercase tracking-[0.22em] text-[#C9A84C]"
+    }
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_padding": "py-20 lg:py-28",
+    "reference_style": "Helix Healthcare: Generous negative space, floating organic cards, rounded-3xl corners, 1px champagne/navy subtle strokes, soft multi-layered shadows without blur dirtiness",
+    "bento_mode": "Tetris Grid for Authenticity and Why Choose Me sections, Mode A with asymmetrical 12-col spans"
+  },
+  "interactive_elements": {
+    "whatsapp_number": "6281321875395",
+    "whatsapp_direct_url": "https://wa.me/6281321875395",
+    "official_consultant_name": "Puspa Fiskiawati",
+    "official_brand_title": "AFC Official Partner — Puspa Fiskiawati",
+    "official_distributor_reference": "afc-indo.com"
+  },
+  "curated_image_assets": {
+    "hero_consultant_portrait": {
+      "image_url": "https://images.unsplash.com/photo-1616325629936-99a9013c29c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxhc2lhbiUyMHdvbWFuJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXQlMjBzbWlsaW5nJTIwZWxlZ2FudHxlbnwwfHx8fDE3OTU0NDE0MDJ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Puspa Fiskiawati — AFC Official Partner & Certified Wellness Consultant",
+      "placement": "Hero right organic rounded mask with floating verified partner badges"
+    },
+    "about_consultant_portrait": {
+      "image_url": "/bu_puspa.jpg",
+      "alt": "Puspa Fiskiawati in consultation setting",
+      "placement": "About Me section left card with authentic seal overlay"
+    },
+    "zen_harmony_texture": {
+      "image_url": "https://images.unsplash.com/photo-1705051738789-02ff513c9beb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxqYXBhbmVzZSUyMHplbiUyMGdhcmRlbiUyMHN0b25lJTIwd2F0ZXIlMjBjYWxtJTIwbHV4dXJ5fGVufDB8fHx8MTc5NTQ0MTQwMnww&ixlib=rb-4.1.0&q=85",
+      "alt": "Japanese Zen Stone Balance Water Calm",
+      "placement": "Philosophy and Japanese 57-Year Heritage background banner accent"
+    },
+    "product_sop_subarashi": {
+      "image_url": "https://images.unsplash.com/photo-1772191530787-b9546da02fbc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBjb3NtZXRpYyUyMGJvdHRsZSUyMHN1cHBsZW1lbnQlMjBwYWNrYWdpbmclMjBjcmVhbSUyMGdvbGR8ZW58MHx8fHwxNzk1NDQxNDAyfDA&ixlib=rb-4.1.0&q=85",
+      "name": "SOP Subarashi Gold",
+      "badge": "Triple Peptide Salmon Ovary",
+      "official_price": "Rp 1.800.000",
+      "bpom": "BPOM RI ML 830531010224",
+      "tagline": "Regenerasi Sel & Sirkulasi Vaskular Optimal"
+    },
+    "product_utsukushhii_gold": {
+      "image_url": "https://images.unsplash.com/photo-1718419466963-5a74903d0ae8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBjb3NtZXRpYyUyMGJvdHRsZSUyMHN1cHBsZW1lbnQlMjBwYWNrYWdpbmclMjBjcmVhbSUyMGdvbGR8ZW58MHx8fHwxNzk1NDQxNDAyfDA&ixlib=rb-4.1.0&q=85",
+      "name": "Utsukushhii Gold Version",
+      "badge": "DNA Salmon & Probiotik Lactic Acid",
+      "official_price": "Rp 1.800.000",
+      "bpom": "BPOM RI ML 867031004218",
+      "tagline": "Imunitas Usus, Anti-Aging & Glowing Radiance"
+    },
+    "product_hikari": {
+      "image_url": "https://images.pexels.com/photos/7670680/pexels-photo-7670680.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "name": "AFC Hikari",
+      "badge": "Brain & Eye Health Specialist",
+      "official_price": "Rp 1.800.000",
+      "bpom": "BPOM RI ML 867031002218",
+      "tagline": "Kesehatan Saraf Otak & Perlindungan Tajam Penglihatan"
+    },
+    "product_sensei_suru": {
+      "image_url": "https://images.pexels.com/photos/7670676/pexels-photo-7670676.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "name": "Sensei Suru Regenerating Serum",
+      "badge": "Marine Placenta Essence",
+      "official_price": "Rp 3.500.000",
+      "bpom": "BPOM RI NA 22202000005",
+      "tagline": "Elixir Regenerasi Kulit Eksklusif dari Asayama Family Club"
+    }
+  },
+  "sections_architecture": [
+    {
+      "id": "navbar",
+      "title": "Sticky Crystal Glass Navigation",
+      "features": [
+        "Brand identity with bespoke Japanese Mon gold icon + 'AFC Official Partner — Puspa Fiskiawati'",
+        "Desktop Links: Beranda, Produk Unggulan, Keaslian & BPOM, Cara Order, Profil Konsultan, FAQ",
+        "Direct WhatsApp CTA button in rich gold shimmer with phone icon",
+        "Mobile collapsible drawer with clean backdrop blur",
+        "data-testid on nav links and buttons"
+      ]
+    },
+    {
+      "id": "hero",
+      "title": "Kinetic Hero with Helix Spaciousness",
+      "features": [
+        "Gold eyebrow badge: 'OFFICIAL DISTRIBUTOR & CERTIFIED HEALTH ADVISOR'",
+        "Masked line-by-line reveal headline: 'Warisan Wellness Jepang untuk Vitalitas Harian Anda'",
+        "Sub-headline detailing 100% original AFC Japan products backed by Asayama Family Club R&D",
+        "Two CTAs: 'Konsultasi Gratis via WhatsApp' (Gold Primary) + 'Eksplorasi Produk Resmi' (Navy Ghost)",
+        "Right side: Asymmetric organic rounded portrait of Puspa Fiskiawati with warm champagne glow",
+        "Floating Glass Badges: 'Mitra Resmi Terverifikasi', '57+ Tahun Riset Farmasi Jepang', 'Jaminan 100% Produk Original & QR Tersegel'",
+        "Subtle floating ambient elements with framer-motion"
+      ]
+    },
+    {
+      "id": "editorial-marquee",
+      "title": "Editorial Japanese Wellness Ribbon",
+      "features": [
+        "Slow drifting typography with items: 'AFC JAPAN (ASAYAMA FAMILY CLUB) 1969', 'BPOM CERTIFIED RESMI', 'HALAL CERTIFIED', 'PATENTED JAPANESE PEPTIDE', 'FREE CONSULTATION WITH PUSPA', 'PENGIRIMAN RESMI KE SELURUH INDONESIA'",
+        "Sophisticated Serif + Monospace styling with gold bullet separators"
+      ]
+    },
+    {
+      "id": "products",
+      "title": "Produk Unggulan AFC (Official Catalog)",
+      "features": [
+        "4 Main Flagships: SOP Subarashi Gold, Utsukushhii Gold, Hikari, Sensei Suru Serum",
+        "Studio clean photography with subtle hover lift and gold border illumination",
+        "Official Retail Price tagged with transparent afc-indo.com standard",
+        "Badges for BPOM ML/NA numbers, Halal Japan, and Clinical Patented Ingredients",
+        "Direct WhatsApp pre-filled order triggers: 'Halo Bu Puspa, saya ingin memesan [Nama Produk]...'",
+        "Modal/Drawer quick detail for ingredients and patent functions"
+      ]
+    },
+    {
+      "id": "why-choose-me",
+      "title": "Mengapa Berkonsultasi Bersama Puspa Fiskiawati",
+      "features": [
+        "4 Asymmetric Helix Bento Cards:",
+        "1. Direct Official Distributor Security (Garansi barcode & segel utuh, tidak pernah repacked)",
+        "2. Personalisasi Dosis & Gaya Hidup (Dampingan konsumsi rutin hingga terasa manfaatnya)",
+        "3. Verifikasi BPOM Instan (Akses panduan cek barcode resmi BPOM Mobile)",
+        "4. Pelayanan Prioritas & Pengiriman Cepat (Packing aman kayu/bubble wrap ke seluruh Nusantara)"
+      ]
+    },
+    {
+      "id": "authenticity-guide",
+      "title": "Pusat Edukasi Keaslian Produk (Anti-Barang Palsu)",
+      "features": [
+        "Direct warning about predatory underpriced counterfeit marketplace products",
+        "3-Step verification: Cek Segel QR Hologram, Verifikasi Nomor BPOM, Validasi ID Distributor Resmi",
+        "Interactive Packaging Verification feature: 'Kirimkan Foto Kotak Produk Anda via WhatsApp untuk Verifikasi Keaslian Bersama Puspa'"
+      ]
+    },
+    {
+      "id": "about-consultant",
+      "title": "Tentang Puspa Fiskiawati",
+      "features": [
+        "Warm narrative on how Puspa became passionate about AFC cellular wellness",
+        "Certifications, official partner badges, ethics commitment",
+        "Core stats: 1,500+ Klien Terbantu, 100% Kepuasan Konsultasi, 5+ Tahun Dedikasi Wellness"
+      ]
+    },
+    {
+      "id": "order-steps",
+      "title": "Cara Order Mudah & Aman",
+      "features": [
+        "Step 1: Pilih Produk & Konsultasikan Kebutuhan Anda",
+        "Step 2: Konfirmasi Pesanan & Faktur Resmi",
+        "Step 3: Pengiriman Terlacak dari Warehouse Resmi",
+        "Step 4: Dampingan Penggunaan Bersama Puspa"
+      ]
+    },
+    {
+      "id": "testimonials",
+      "title": "Kisah Nyata Vitalitas & Kesehatan",
+      "features": [
+        "Real personal stories: Pemulihan Pasca Sakit, Vitalitas Lansia, Perbaikan Tekstur Kulit, Daya Ingat & Fokus Kerja",
+        "Verified Customer stamps, city locations (Jakarta, Surabaya, Bandung, Medan)"
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Pertanyaan yang Sering Diajukan",
+      "features": [
+        "Shadcn Accordion with elegant gold indicators",
+        "Covers: Apakah aman dikonsumsi dengan obat dokter? Berapa lama hasil mulai terasa? Bagaimana cara membedakan produk asli vs palsu? Apakah pengiriman aman ke luar pulau?"
+      ]
+    },
+    {
+      "id": "cta-banner",
+      "title": "Konsultasi Personal Langsung",
+      "features": [
+        "Deep navy card with gold metallic typography",
+        "Direct fast WhatsApp trigger button with pulsing live status indicator"
+      ]
+    },
+    {
+      "id": "footer",
+      "title": "Footer & Disclaimer Resmi",
+      "features": [
+        "Official Partner Credentials & contact information",
+        "Clear healthcare legal disclaimer that supplements support wellness alongside healthy lifestyle",
+        "Quick navigation and WhatsApp contact"
+      ]
+    },
+    {
+      "id": "floating-whatsapp",
+      "title": "Floating Instant WhatsApp Contact Pill",
+      "features": [
+        "Fixed bottom-right button with subtle pulsing gold-green beacon and avatar thumbnail",
+        "One-click direct conversation opener with pre-filled greeting"
+      ]
+    }
+  ],
+  "testing_requirements": {
+    "data_testids": [
+      "navbar-brand-logo",
+      "nav-link-beranda",
+      "nav-link-produk",
+      "nav-link-keaslian",
+      "nav-link-cara-order",
+      "nav-link-tentang-saya",
+      "nav-link-faq",
+      "nav-cta-whatsapp-button",
+      "hero-primary-cta-button",
+      "hero-secondary-cta-button",
+      "product-card-sop-subarashi",
+      "product-card-utsukushhii",
+      "product-card-hikari",
+      "product-card-sensei-suru",
+      "order-whatsapp-button-sop",
+      "order-whatsapp-button-utsukushhii",
+      "order-whatsapp-button-hikari",
+      "order-whatsapp-button-sensei",
+      "verify-authenticity-whatsapp-button",
+      "faq-accordion-item",
+      "floating-whatsapp-widget"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use Javascript (.js / .jsx) files only as per CRA configuration (no TypeScript .tsx files).",
+    "Install required styling and icon dependencies: 'lucide-react' is present; use it for all medical, Japanese wellness, checkmark, and shield icons.",
+    "Implement Lenis smooth scrolling or Framer Motion scroll triggers for buttery luxury feel.",
+    "Ensure 100% mobile responsiveness with high-touch buttons and legible typography.",
+    "All interactive and CTA buttons must open 'https://wa.me/6281321875395?text=...' with URL-encoded polite Indonesian messages tailored to each product or action.",
+    "Respect contrast: Text on cream background must use deep navy (#0B1C2D or #162E47) never light grey. Gold accents must stay rich (#C9A84C) with dark text over light gold or white text over deep navy.",
+    "Strictly follow the 'Helix' layout archetype: roomy spacing (py-20 to py-28), rounded-3xl cards, gentle 1px borders, subtle floating badges.",
+    "Incorporate the original SVG logo mark: A geometric Japanese Kamon/Crest stylized with gold circular stroke and health sprout motif, also configured as favicon."
+  ]
+}
